@@ -13,20 +13,20 @@
 @font-face { font-family: Lato; font-weight: 400; src: url(/assets/lato-regular.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: Lato; font-weight: 700; src: url(/assets/lato-bold.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: Lato; font-weight: 900; src: url(/assets/lato-black.woff2) format("woff2"); font-display: swap; }
-:root { --teal: #5ab0ae; --ground: #4f9594; --bone: #f4eee2; --ink: #221c2c; --muted: #5d5568; }
+:root { --sky: #cdebf5; --ground: #abc4cd; --bone: #f4eee2; --ink: #221c2c; --muted: #5d5568; }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { font-family: Lato, system-ui, sans-serif; color: var(--ink); background: var(--bone); line-height: 1.5; }
 a { color: inherit; }
-.hero { position: relative; background: var(--teal); text-align: center; padding: 56px 20px 0; }
+.hero { position: relative; background: var(--sky); text-align: center; padding: 56px 20px 0; }
 .lang { position: absolute; top: 16px; right: 20px; font-weight: 700; text-underline-offset: 3px; }
 .icon { width: 96px; height: 96px; border-radius: 22px; border: 3px solid var(--ink); }
 h1 { margin: 16px 0 4px; font-weight: 900; font-size: clamp(44px, 9vw, 72px); line-height: 1.05;
      color: var(--bone); paint-order: stroke fill; -webkit-text-stroke: 6px var(--ink);
      text-shadow: 0 5px 0 rgba(34, 28, 44, .25); }
 .tagline { margin: 12px auto 0; max-width: 40em; text-wrap: balance; font-size: 20px; font-weight: 700; color: var(--ink); }
-/* The last 8 of the strip's 270 rows are ground, so the feet stand on it at any width. */
-.strip-wrap { margin: 28px -20px 0; background: linear-gradient(var(--teal) 97.04%, var(--ground) 0); }
+/* The bottom 16 of the strip's 540 rows are ground, so the feet stand on it at any width. */
+.strip-wrap { margin: 28px -20px 0; background: linear-gradient(var(--sky) 97.04%, var(--ground) 0); }
 .strip { display: block; width: 100%; max-width: 1024px; height: auto; margin: 0 auto; }
 .ground { height: 40px; background: var(--ground); }
 main { max-width: 880px; margin: 0 auto; padding: 48px 20px 24px; }
