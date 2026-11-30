@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habipuku</title>
+<meta name="description" content="Hábitos fazem o avatar crescer. Lapsos desbotam, o progresso fica. Sem cadastro.">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="alternate" hreflang="en" href="/">
+<link rel="alternate" hreflang="pt-BR" href="/pt-br/">
+<style>
+/* Fonts are served from this site, not a font CDN, so a visit makes no third-party request. */
+@font-face { font-family: Lato; font-weight: 400; src: url(/assets/lato-regular.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Lato; font-weight: 700; src: url(/assets/lato-bold.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Lato; font-weight: 900; src: url(/assets/lato-black.woff2) format("woff2"); font-display: swap; }
+:root { --teal: #5ab0ae; --ground: #4f9594; --bone: #f4eee2; --ink: #221c2c; --muted: #5d5568; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: Lato, system-ui, sans-serif; color: var(--ink); background: var(--bone); line-height: 1.5; }
+a { color: inherit; }
+.hero { position: relative; background: var(--teal); text-align: center; padding: 56px 20px 0; }
+.lang { position: absolute; top: 16px; right: 20px; font-weight: 700; text-underline-offset: 3px; }
+.icon { width: 96px; height: 96px; border-radius: 22px; border: 3px solid var(--ink); }
+h1 { margin: 16px 0 4px; font-weight: 900; font-size: clamp(44px, 9vw, 72px); line-height: 1.05;
+     color: var(--bone); paint-order: stroke fill; -webkit-text-stroke: 6px var(--ink);
+     text-shadow: 0 5px 0 rgba(34, 28, 44, .25); }
+.tagline { margin: 12px auto 0; max-width: 40em; text-wrap: balance; font-size: 20px; font-weight: 700; color: var(--ink); }
+/* The last 8 of the strip's 270 rows are ground, so the feet stand on it at any width. */
+.strip-wrap { margin: 28px -20px 0; background: linear-gradient(var(--teal) 97.04%, var(--ground) 0); }
+.strip { display: block; width: 100%; max-width: 1024px; height: auto; margin: 0 auto; }
+.ground { height: 40px; background: var(--ground); }
+main { max-width: 880px; margin: 0 auto; padding: 48px 20px 24px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 2px solid var(--ink); border-radius: 16px; padding: 20px; box-shadow: 0 4px 0 var(--ink); }
+.card h2 { margin: 0 0 6px; font-size: 19px; font-weight: 900; }
+.card p { margin: 0; color: var(--muted); }
+.status { text-align: center; margin: 40px 0 0; color: var(--muted); }
+footer { max-width: 880px; margin: 0 auto; padding: 24px 20px 48px; border-top: 2px dashed #d8cfbf;
+         display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: center; font-weight: 700; }
+footer a { text-decoration-thickness: 2px; text-underline-offset: 3px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <a class="lang" href="/" lang="en" hreflang="en">English</a>
+  <img class="icon" src="/assets/icon-192.png" alt="" width="96" height="96">
+  <h1>Habipuku</h1>
+  <p class="tagline">Hábitos fazem o avatar crescer. Lapsos desbotam, o progresso fica. Sem cadastro.</p>
+  <div class="strip-wrap"><img class="strip" src="/assets/avatars.png" alt="O avatar crescendo de esqueletinho até a altura inteira e depois evoluindo para morto-vivo" width="1024" height="270"></div>
+</header>
+<div class="ground"></div>
+<main>
+  <div class="cards">
+    <section class="card">
+      <h2>Um espelho, não um juiz</h2>
+      <p>Marque um hábito como feito e ele rende XP e moedas. Deixe um escorregar e o avatar mostra, com delicadeza e por um tempo.</p>
+    </section>
+    <section class="card">
+      <h2>O progresso fica</h2>
+      <p>A experiência nunca se perde, e seu avatar nunca volta de estágio. Volte e ele se recupera mais rápido do que desbotou.</p>
+    </section>
+    <section class="card">
+      <h2>Equipamentos e ouro</h2>
+      <p>Gaste moedas em roupas e armaduras na loja. Cada área da sua vida aparece no avatar.</p>
+    </section>
+  </div>
+  <p class="status">Um app de hábitos para Android.</p>
+</main>
+<footer>
+  <a href="https://akihirohh.github.io/habipuku-privacy/pt-br">Política de privacidade</a>
+  <a href="https://akihirohh.github.io/habipuku-privacy/" lang="en">Privacy policy</a>
+</footer>
+</body>
+</html>
